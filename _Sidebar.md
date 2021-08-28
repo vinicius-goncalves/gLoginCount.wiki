@@ -1,7 +1,4 @@
 [Página inicial](Home)
 
-Guia
-- **[Funções](Funções)**
-
-Outros
-- **[Sobre](Sobre)**
+Guia para o usuário
+- **[Funções e Sobre](Sobre)**
